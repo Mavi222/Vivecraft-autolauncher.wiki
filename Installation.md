@@ -9,6 +9,6 @@ click on OK, then click on Add Selected Programs
 3. Go to the Properties of Vivecraft launcher and check the Include in VR Library
 ![](https://i.imgur.com/8MvZSLT.png)
 
-![](https://i.imgur.com/KzTbik2.png)
+![](https://i.imgur.com/fAzFnL0.png)
 
 Now you should be able to see it in your VR library and launch it directly from your Vive headset.
