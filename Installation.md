@@ -2,7 +2,13 @@
 ![](http://i.imgur.com/2bQd4ML.png)
 
 2. Add Vivecraft Launcher as a non-steam game
+![](https://i.imgur.com/DcawuBB.png)
+click on Browse, find the exe file you downloaded
+click on OK, then click on Add Selected Programs
 
 3. Go to the Properties of Vivecraft launcher and check the Include in VR Library
+![](https://i.imgur.com/8MvZSLT.png)
+
+![](https://i.imgur.com/KzTbik2.png)
 
 Now you should be able to see it in your VR library and launch it directly from your Vive headset.
