@@ -1,4 +1,5 @@
 1. Download the Vivecraft Launcher.exe
+![](http://i.imgur.com/2bQd4ML.png)
 
 2. Add Vivecraft Launcher as a non-steam game
 
