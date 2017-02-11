@@ -8,6 +8,7 @@
 3. Add Vivecraft Launcher as a non-steam game
 
 ![](https://i.imgur.com/DcawuBB.png)
+
 click on Browse, find the exe file you downloaded
 click on OK, then click on Add Selected Programs
 
