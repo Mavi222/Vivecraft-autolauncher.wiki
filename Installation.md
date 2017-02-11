@@ -19,4 +19,4 @@ Now you should be able to see it in your VR library and launch it directly from 
 
 If you run Vivecraft Autolauncher for the first time, it will ask you where is the location of the Minecraft.exe (Minecraft Launcher). It will save the location of the Minecraft.exe to the file called "location.txt". If you moved your Minecraft.exe after running my autolauncher, you should delete the file location.txt to be able to choose the location of Minecraft.exe again (or just write the full path into the location.txt file)
 
-**MAKE SURE THE VIVECRAFT IS THE LAST PLAYED VERSION, THE SCRIPT WILL NOT CHOOSE THE VIVECRAFT ITSELF. YOU NEED TO HAVE IT SELECTED AS THE MOST RECENT**
+**MAKE SURE THE VIVECRAFT IS THE LAST PLAYED VERSION, THE SCRIPT WILL NOT CHOOSE THE VIVECRAFT FROM THE DROPDOWN MENU ITSELF.**
