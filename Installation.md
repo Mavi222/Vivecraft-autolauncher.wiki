@@ -1,7 +1,9 @@
 1. Download the Vivecraft Launcher.exe
 ![](http://i.imgur.com/2bQd4ML.png)
 
-2. If you run Vivecraft Autolauncher for the first time, it will ask you where is the location of the Minecraft.exe (Minecraft Launcher).
+2. If you run Vivecraft Autolauncher for the first time, it will ask you where is the location of the Minecraft.exe (Minecraft Launcher). It will save the location of the Minecraft.exe to the file called "location.txt". 
+
+If you moved your Minecraft.exe after running my autolauncher, you should delete the file location.txt to be able to choose the location of Minecraft.exe again (or just write the full path into the location.txt file)
 
 3. Add Vivecraft Launcher as a non-steam game
 ![](https://i.imgur.com/DcawuBB.png)
